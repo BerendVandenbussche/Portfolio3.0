@@ -1,4 +1,8 @@
 <script setup>
+import { useI18n } from "vue-i18n";
+
+const { t } = useI18n();
+
 defineProps({
   navigationItem: String,
 });
@@ -6,7 +10,7 @@ defineProps({
 
 <template>
   <router-link :to="`#${navigationItem}`" class="py-2 px-4">
-    {{ navigationItem }}
+    {{ t(`navigation.${navigationItem}`) }}
   </router-link>
 </template>
 

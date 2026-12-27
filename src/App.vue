@@ -68,7 +68,7 @@ const navigationItems = computed(() => getNavigationItems());
     <footer class="flex justify-center p-2">
       <contact-item
         icon-name="mail"
-        link="mailto:contact@berendvandenbussche.be"
+        link="mailto:info@berendvandenbussche.be"
       />
       <contact-item
         icon-name="linkedin"

@@ -12,7 +12,7 @@ const currentAge = computed(
 <template>
   <div class="grid grid-cols-1 md:grid-cols-2 md:gap-24">
     <div>
-      <h1 class="text-theme">About me</h1>
+      <h1 class="text-theme">{{ t("about.title") }}</h1>
       <div class="p-2">
         <p>
           🎂:
@@ -21,8 +21,8 @@ const currentAge = computed(
         <p>📱: {{ t("about.phone") }}</p>
         <p>
           📧:
-          <a class="underline" href="mailto:contact@berendvandenbussche.be">
-            contact@berendvandenbussche.be
+          <a class="underline" href="mailto:info@berendvandenbussche.be">
+            info@berendvandenbussche.be
           </a>
         </p>
         <p>🚘: {{ t("about.drivers-license") }}</p>
@@ -30,15 +30,21 @@ const currentAge = computed(
       </div>
       <div class="pt-12">
         {{ t("about.about-me-text-1") }}<br /><br />
-        {{ t("about.about-me-text-2") }}
-        <router-link class="underline" to="#Homelab">
-          {{ t("about.about-me-link-1") }}
-        </router-link>
+        <i18n-t keypath="about.about-me-text-2" scope="global">
+          <template #inuits>
+            <a class="underline" href="https://inuits.eu" target="_blank">{{
+              t("about.about-me-link-2")
+            }}</a>
+          </template>
+        </i18n-t>
         <br /><br />
-        {{ t("about.about-me-text-3") }}
-        <a class="underline" href="https://inuits.eu" target="_blank">
-          {{ t("about.about-me-link-2") }}</a
-        >.
+        <i18n-t keypath="about.about-me-text-3" scope="global">
+          <template #homelab>
+            <router-link class="underline" to="#Homelab">{{
+              t("about.about-me-link-1")
+            }}</router-link>
+          </template>
+        </i18n-t>
       </div>
     </div>
     <div class="hidden h-full md:flex items-center overflow-hidden">

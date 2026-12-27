@@ -2,21 +2,29 @@
   "home": {
     "name": "Berend",
     "surname": "Vandenbussche",
-    "position": "Frontend developer"
+    "position": "Software engineer"
+  },
+  "navigation": {
+    "Home": "Home",
+    "About": "About",
+    "Skills": "Skills",
+    "Homelab": "Homelab"
   },
   "about": {
+    "title": "About me",
     "birthday": "28 February 2000 ({currentAge} years)",
     "phone": "+32 468 23 90 99",
     "drivers-license": "B license",
     "operating-systems": "MacOS & EndeavourOS",
-    "about-me-text-1": " My journey in tech began in high school, where I explored Multimedia, gaining proficiency in the Adobe software suite and foundational HTML & CSS. I then pursued a Bachelor's degree in Media and Communication Technologies at Howest, specializing in Web & App Development. While this program prepared me as a full-stack developer, my primary passion and expertise lie in frontend development. That said, I'm always keen to expand my skillset and am open to learn new technologies.",
-    "about-me-text-2": "Speaking of passions, it might seem contradictory given my general disdain for traditional printers, but 3D printing is a serious hobby of mine! Beyond printing, I also enjoy managing my homelab, which includes a Raspberry Pi running Home Assistant, Immich and some other open source projects. Find more details about my homelab",
-    "about-me-link-1": "here.",
-    "about-me-text-3": "Currently, I'm applying this passion as an Open Source Consultant - Frontend Developer at",
+    "about-me-text-1": "I got into tech in high school, where I studied Multimedia and learned the Adobe suite and my first HTML and CSS. After that I studied Media and Communication Technologies at Howest, with a focus on web and app development.",
+    "about-me-text-2": "Since 2021 I've been working at {inuits}, mostly on Elody, an open source platform for data and digital asset management. Vue.js is what I know best, but I've always built the Node.js and GraphQL layer behind it as well. I also work on our CI/CD and deployments, and more recently I've started doing backend work in Python.",
+    "about-me-link-1": "here",
+    "about-me-text-3": "I like knowing how things work under the hood. That's also why I run a homelab, with Home Assistant, Immich and some other open source projects on a Raspberry Pi. You can read more about it {homelab}. And even though I can't stand regular printers, 3D printing is a serious hobby of mine.",
     "about-me-link-2": "Inuits",
     "hello": "Hello, I am"
   },
   "skills": {
+    "title": "Skills & projects"
   },
   "homelab": {
     "under-construction": "Under development"

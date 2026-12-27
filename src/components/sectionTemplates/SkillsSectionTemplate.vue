@@ -1,6 +1,9 @@
 <script setup>
+import { useI18n } from "vue-i18n";
 import { BubbleUi } from "vue-bubble-ui";
 import ProjectItem from "@/components/projects/ProjectItem.vue";
+
+const { t } = useI18n();
 
 const options = {
   size: 200,
@@ -18,8 +21,13 @@ const options = {
 
 const technologies = [
   {
-    name: "Vue",
-    backgroundColor: "#0f607f",
+    name: "Python",
+    backgroundColor: "#4ca2e2",
+    textColor: "white",
+  },
+  {
+    name: "Swift",
+    backgroundColor: "#184b89",
     textColor: "white",
   },
   {
@@ -33,18 +41,25 @@ const technologies = [
     textColor: "white",
   },
   {
-    name: "Python",
-    backgroundColor: "#4ca2e2",
+    name: "Vue",
+    backgroundColor: "#0f607f",
     textColor: "white",
   },
   {
-    name: "Swift",
-    backgroundColor: "#184b89",
+    name: "Node.js",
+    icon: "nodejs",
+    backgroundColor: "#1c6579",
     textColor: "white",
   },
   {
     name: "Graphql",
     backgroundColor: "#138fd7",
+    textColor: "white",
+  },
+  {
+    name: "GitLab CI/CD",
+    icon: "gitlab",
+    backgroundColor: "#184b89",
     textColor: "white",
   },
   {
@@ -72,7 +87,7 @@ const technologies = [
 
 <template>
   <div>
-    <h1 class="text-theme pb-4">Skills & projects</h1>
+    <h1 class="text-theme pb-4">{{ t("skills.title") }}</h1>
     <div class="grid grid-cols-1 md:grid-cols-2 md:gap-24">
       <div class="w-full pb-4 h-[50vh] md:h-screen">
         <bubble-ui :items="technologies" :options="options">
@@ -86,7 +101,7 @@ const technologies = [
                 :style="{ opacity: bubble.bubbleSize }"
               >
                 <img
-                  :src="`/images/technologies/${item.name.toLowerCase()}.svg`"
+                  :src="`/images/technologies/${item.icon ?? item.name.toLowerCase()}.svg`"
                   :alt="`${item.name} logo`"
                 />
                 <p class="technologyName" :style="{ color: item.textColor }">
